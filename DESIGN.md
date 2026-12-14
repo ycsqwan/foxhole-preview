@@ -42,22 +42,6 @@ EVE-O Preview 的 `LiveThumbnailView` 正是每个预览一个 `Form`，注册�
 | 宽高比 | 直接拉伸到目标矩形 | 按源客户区等比计算 letterbox 目标矩形，多余区域留黑边 |
 | 单实例 | Mutex | 暂未实现 |
 
-## 竞品调研（2026-12）
-
-在做这两个功能前，先确认了社区已有方案：
-
-- **Tommythebold/Foxhole-MultiBoxer**（AHK v2，持续更新）——功能最全的直接竞品：
-  Steam 自动登录（凭据管理器）、自动创建/清理沙盘、workflow 链、每槽位 DWM 预览窗、
-  多套布局、预览编辑模式（整体移动/等比缩放/吸附）、窗口与状态 overlay、热键含切槽/上一个号。
-  它的预览同样是"每槽位一个顶层 GUI + `DwmRegisterThumbnail`"，直接拉伸不保宽高比，也没有抓图兜底。
-  它还有输入类功能（AutoWalk、VSpam、按键广播），本项目刻意不做。
-- **wowitsafox/Foxhole-Multibox**——早期 AHK 脚本，只做 `ControlSend` 到 `[#] War` 窗口。
-- **SebastienDuruz/sandbox-manager**——通用 Sandboxie 多开启动器（C#/Avalonia/SQLite），无游戏预览。
-- **valknarr/bifrost**——EVE Frontier 多角色沙盘管理器（Rust/Tauri），思路同源。
-- **EVE-O Preview**——预览架构蓝本。
-
-结论：Foxhole 专用工具存在，但"预览保宽高比 + DWM 失效兜底"目前没人做；这两点作为差异化实现。
-
 ## 本项目结构
 
 ```
