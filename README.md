@@ -118,16 +118,6 @@
 - 抓图兜底：`PrintWindow(PW_RENDERFULLCONTENT)` 优先，失败再 `BitBlt`；4 fps，后台线程抓、
   WPF `Image` 显示，标题条会亮起橙色「抓图」标记。
 
-## 同类工具
-
-| 项目 | 说明 |
-| --- | --- |
-| [Foxhole-MultiBoxer](https://github.com/Tommythebold/Foxhole-MultiBoxer) | 最完整的 Foxhole 多开工具（AHK v2）：Steam 自动登录、沙盘自动配置、workflow、预览窗+多布局、overlay、输入相关热键。我们没做账号密码托管和输入广播。 |
-| [Foxhole-Multibox](https://github.com/wowitsafox/Foxhole-Multibox) | 早期 AHK 小脚本，只做按键 `ControlSend` 到 `[#] War` 窗口。 |
-| [sandbox-manager](https://github.com/SebastienDuruz/sandbox-manager) | 通用 Sandboxie 多开启动器（C#/Avalonia，SQLite profile），没有游戏预览。 |
-| [bifrost](https://github.com/valknarr/bifrost) | EVE Frontier 多开管理器（Rust/Tauri），每角色一个沙盘环境。 |
-| [EVE-O Preview](https://github.com/Phrynohyas/eve-o-preview) | 本项目预览架构的蓝本：每客户端一个顶层窗口 + DWM 缩略图。 |
-
 更多实现细节与 EVE-O Preview 的对照见 [DESIGN.md](DESIGN.md)。
 
 ## 构建
@@ -171,10 +161,14 @@
 
 ## 路线图
 
-- [ ] 多套预览布局（MultiBoxer 的"布局下拉"）
+- [ ] 多套预览布局（可保存、切换多套预览位置）
 - [ ] 多显示器下按显示器记忆预览布局
 - [ ] 一键"跟随当前客户端"整组预览换位（EVE-O 的 per-client layout）
 - [ ] 预览窗整体移动/等比缩放的编辑模式
+
+## 许可
+
+本项目以 [Apache License 2.0](LICENSE) 发布。Copyright 2026 ycsqwan。
 
 
 

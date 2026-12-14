@@ -20,6 +20,10 @@
     <Version>0.2.0</Version>
     <Product>Foxhole Preview</Product>
     <Company>Foxhole Preview</Company>
+    <Copyright>Copyright 2026 ycsqwan</Copyright>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/ycsqwan/foxhole-preview</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
     <Description>EVE-O Preview-style multibox window manager for Foxhole + Sandboxie: live DWM previews, click-to-focus, hover zoom, per-slot hotkeys, sandbox launch/stop, and host + sandboxed client support.</Description>
   </PropertyGroup>
 

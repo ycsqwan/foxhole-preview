@@ -97,7 +97,7 @@
                     <StackPanel>
                         <TextBlock Text="致谢与声明" FontSize="15" FontWeight="SemiBold" Margin="0,0,0,6" />
                         <TextBlock TextWrapping="Wrap" Foreground="#555555" LineHeight="19"
-                                   Text="• 预览窗口的架构（每个客户端一个顶层窗口 + DWM 缩略图挂在窗口自身 HWND 上、周期重建缩略图）受 EVE-O Preview 启发；EVE-O Preview 以 MIT 许可发布，本项目没有包含它的代码。&#x0a;• 缩略图由 Windows DWM 提供；抓图兜底使用 PrintWindow / BitBlt。&#x0a;• 本工具只做窗口管理：不修改游戏、不注入进程、不读取游戏内存、不模拟游戏输入、不保存账号凭据、不联网。&#x0a;• 多开与账号使用请遵守 Foxhole 的 Code of Conduct 与 EULA。" />
+                                   Text="• 预览窗口的架构（每个客户端一个顶层窗口 + DWM 缩略图挂在窗口自身 HWND 上、周期重建缩略图）受 EVE-O Preview 启发；EVE-O Preview 以 MIT 许可发布，本项目没有包含它的代码。&#x0a;• 缩略图由 Windows DWM 提供；抓图兜底使用 PrintWindow / BitBlt。&#x0a;• 本工具只做窗口管理：不修改游戏、不注入进程、不读取游戏内存、不模拟游戏输入、不保存账号凭据、不联网。&#x0a;• 本项目以 Apache License 2.0 发布（Copyright 2026 ycsqwan）。&#x0a;• 多开与账号使用请遵守 Foxhole 的 Code of Conduct 与 EULA。" />
                     </StackPanel>
                 </Border>
             </StackPanel>
